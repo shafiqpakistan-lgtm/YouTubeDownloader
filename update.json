@@ -3,5 +3,5 @@
   "latest_version": "1.1",
   "exe_name": "YouTubeDownloader_Ver-1.1.exe",
   "download_url": "https://github.com/shafiqpakistan-lgtm/YouTubeDownloader/releases/download/v1.1/YouTubeDownloader_Ver-1.1.exe",
-  "release_notes": "Stable release with auto update support"
+  "release_notes": "Initial stable release with silent GitHub-based auto update."
 }
